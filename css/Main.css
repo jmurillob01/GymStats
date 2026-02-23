@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    padding: 10px;
+}
+
+#nav {
+    background-color: blue;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 10px;
+}
+
+.navbar-brand{
+    color: #eeeeee;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: bold;
+}
+
+#card{
+    border: 20px;
+}
